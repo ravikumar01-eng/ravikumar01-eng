@@ -15,10 +15,6 @@ I'm a Full-Stack Developer based in Pakistan, interested in building practical, 
 
 **Backend**
 - PHP
-- C#
-
-**Frameworks & Platforms**
-- .NET
 
 **Databases**
 - MySQL
