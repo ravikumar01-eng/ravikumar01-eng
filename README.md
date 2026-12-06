@@ -1,26 +1,34 @@
-# Ravi Kumar
-### Full-Stack Developer | Web Development | AI & Prompt Engineering
+# Ravi Kumar | Full-Stack Developer
 
-I'm a Full-Stack Developer based in Pakistan, interested in building practical, user-friendly web applications and digital solutions. I work across frontend and backend technologies and use AI tools and prompt engineering to support research, problem-solving, and development workflows.
+### Building Ideas into Digital Solutions
 
----
+I'm a Full-Stack Developer based in Pakistan, passionate about web development, AI technologies, and building practical digital solutions. Alongside my development skills, I have knowledge of Prompt Engineering and working with various AI tools to design effective prompts, manage AI-assisted tasks, solve problems, and streamline workflows.
 
-## Tech Stack
+### 💻 Technologies & Skills
 
-**Frontend**
+**Frontend Development**
+
 - HTML5
 - CSS3
 - JavaScript
-- Bootstrap
 
-**Backend**
+**Backend Development**
+
 - PHP
+- C#
+
+**Frameworks & Platforms**
+
+- Bootstrap
+- .NET
 
 **Databases**
+
 - MySQL
 - SQL Server
 
-## AI & Prompt Engineering
+### 🤖 AI & Prompt Engineering
+
 - Prompt Engineering
 - AI Tools Proficiency
 - AI-Assisted Development
@@ -28,28 +36,34 @@ I'm a Full-Stack Developer based in Pakistan, interested in building practical, 
 - AI-Based Problem Solving
 - AI Tool Integration
 
-## Featured Project
+### 🚀 Featured Projects
 
-### AI Logic-Based Sector Analyzer
-An interactive web-based tool that evaluates a sector using user-provided ratings and a weighted, rule-based scoring system.
+**AI Logic-Based Sector Analyzer**
 
-- Responsive interface built with HTML, CSS, and JavaScript
-- Weighted scoring and potential classification
-- Clear recommendations based on calculated results
+- An interactive sector analysis tool.
+- Rule-based scoring and analysis.
+- Built using HTML, CSS and JavaScript.
 
-**[Live Demo](https://ravikumar01-eng.github.io/projects/)** · **[View Source Code](https://github.com/ravikumar01-eng/projects)**
+[View Project Repository](https://github.com/ravikumar01-eng/projects)
 
-## Other Work
+### Other Work
+
 - [Web Development Projects](https://github.com/ravikumar01-eng/web-development-projects)
 
-## Currently Learning
-- C#
-- .NET
+### 🎯 What I Focus On
 
-## Connect
-- **LinkedIn:** [linkedin.com/in/ravi-kumar-892058454](https://www.linkedin.com/in/ravi-kumar-892058454)
-- **GitHub:** [github.com/ravikumar01-eng](https://github.com/ravikumar01-eng)
+- Responsive Web Development
+- Full-Stack Application Development
+- Database Management
+- AI-Powered Solutions
+- Problem Solving
+- Building User-Friendly Interfaces
+
+### 📫 Connect With Me
+
+- **GitHub:** [https://github.com/ravikumar01-eng](https://github.com/ravikumar01-eng)
+- **LinkedIn:** [https://www.linkedin.com/in/ravi-kumar-892058454](https://www.linkedin.com/in/ravi-kumar-892058454)
 
 ---
 
-*Building useful digital experiences, one project at a time.*
+*Turning ideas into functional digital experiences.*
