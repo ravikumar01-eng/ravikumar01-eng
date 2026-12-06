@@ -44,7 +44,7 @@ I'm a Full-Stack Developer based in Pakistan, passionate about web development, 
 - Rule-based scoring and analysis.
 - Built using HTML, CSS and JavaScript.
 
-[View Project Repository](https://github.com/ravikumar01-eng/projects)
+[Live Demo](https://ravikumar01-eng.github.io/projects/) · [View Source Code](https://github.com/ravikumar01-eng/projects)
 
 ### Other Work
 
